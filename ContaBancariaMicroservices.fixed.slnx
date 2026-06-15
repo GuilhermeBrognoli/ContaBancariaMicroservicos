@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="microservice-contabancaria/ContaBancaria/Template/microservice-conta-bancaria.csproj" />
+  <Project Path="microservice-movimentacoes/MovimentacoesBancarias/Template/microservice-movimentacoes-bancarias.csproj" />
+  <Project Path="microservice-notificacao/NotificacaoService/microservice-notificacao.csproj" />
+  <Project Path="microservices-pagamento/Pagamentos/Template/microservice-pagamentos.csproj" />
+  <Project Path="microservices-solicitar-cartaao/Template/microservice-solicitar-cartao.csproj" />
+</Solution>
