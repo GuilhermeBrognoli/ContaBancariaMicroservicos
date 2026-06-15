@@ -163,6 +163,3 @@ Exemplo de pagamento:
 }
 ```
 
-## Validacao
-
-Os cinco microsservicos foram compilados com `dotnet build` em ambiente local e finalizaram com `0` erros e `0` avisos.
